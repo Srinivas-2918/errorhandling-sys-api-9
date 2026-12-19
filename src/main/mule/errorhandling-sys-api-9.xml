@@ -34,6 +34,7 @@ payload]]></ee:set-payload>
 			</ee:message>
 		</ee:transform>
 		<logger level="INFO" doc:name="Logger" doc:id="03936f47-071b-46a5-85ec-26f858e20e9f" message="#[payload]"/>
+		<logger level="INFO" doc:name="Logger" doc:id="efa70054-961e-496b-82e0-0e9854614fab" />
 		<error-handler >
 			<on-error-propagate enableNotifications="true" logException="true" doc:name="On Error Propagate" doc:id="daad59de-e67e-45a6-85e1-2e6ed30f6bbb" >
 				<ee:transform doc:name="Transform Message" doc:id="50d5a457-8b9e-4848-a2c1-d6deb74a79d8" >
